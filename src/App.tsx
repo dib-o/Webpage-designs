@@ -15,10 +15,10 @@ const App = () => {
   const [current, setCurrent] = useState("home");
 
   const bgImage = [BY, BR, BG, BP, BB];
-  const borderColor = ["border-gold", "border-blood", "border-leaf", "border-lilac", , "border-water"];
+  // const borderColor = ["border-gold", "border-blood", "border-leaf", "border-lilac", , "border-water"];
   const bgColor = ["bg-gold", "bg-blood", "bg-leaf", "bg-lilac", "bg-water"];
   const fontColor = ["text-gold", "text-blood", "text-leaf", "text-lilac", "text-water"];
-  const hoverBgColor = ["hover:bg-gold", "hover:bg-blood", "hover:bg-leaf", "hover:bg-lilac", "hover:bg-water"];
+  // const hoverBgColor = ["hover:bg-gold", "hover:bg-blood", "hover:bg-leaf", "hover:bg-lilac", "hover:bg-water"];
   const hoverfontColor = ["hover:text-gold", "hover:text-blood", "hover:text-leaf", "hover:text-lilac", "hover:text-water"];
   const beforebgColor = ["before:bg-gold", "before:bg-blood", "before:bg-leaf", "before:bg-lilac", "before:bg-water"];
   const beforefontColor = ["before:text-gold", "before:text-blood", "before:text-leaf", "before:text-lilac", "before:text-water"];
